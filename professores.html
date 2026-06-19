@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="assets/ufma-logo.png">
+    <title>Professores | Licenciatura em Artes Visuais UFMA</title>
+    <meta name="description" content="Corpo docente da Licenciatura em Artes Visuais da UFMA, com titulação, mini-bio, Lattes e foto.">
+    <meta property="og:title" content="Professores | Artes Visuais UFMA">
+    <meta property="og:description" content="Docentes da Licenciatura em Artes Visuais da Universidade Federal do Maranhão.">
+    <meta property="og:type" content="website">
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..900,0..100,0..1&family=Inter:wght@400;550;650;750;850;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+  </head>
+  <body data-page="professores">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="brand" href="index.html" aria-label="Artes Visuais UFMA">
+          <span class="brand__top">ARTES VISUAIS</span>
+          <span class="brand__bottom">UFMA</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir navegação" aria-controls="site-nav" aria-expanded="false">
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="nav-panel" id="site-nav" aria-label="Navegação principal">
+          <a class="nav-link" href="index.html">Perfil</a>
+          <a class="nav-link" href="historia.html">História</a>
+          <a class="nav-link" href="curriculo.html">Currículo</a>
+          <a class="nav-link" href="professores.html">Professores</a>
+          <a class="nav-link" href="projetos.html">Projetos</a>
+          <a class="nav-link" href="area-do-aluno.html">Área do aluno</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="page-hero" aria-labelledby="page-title">
+        <div class="page-hero__grid">
+          <div data-reveal>
+            <p class="eyebrow">Professores</p>
+            <h1 class="display" id="page-title" data-split>Corpo docente</h1>
+          </div>
+          <p class="lead" data-reveal>Professores da Licenciatura em Artes Visuais da Universidade Federal do Maranhão.</p>
+        </div>
+      </section>
+
+      <section class="section-tight hairline" aria-labelledby="teachers-title">
+        <div class="container">
+          <div class="teacher-intro" data-reveal>
+            <div>
+              <p class="eyebrow">Docentes</p>
+              <h2 class="display" id="teachers-title">Professores</h2>
+            </div>
+            <p class="teacher-count" id="teacherCount"></p>
+          </div>
+          <div class="teachers-grid" id="teachersGrid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="teacherModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__dialog" role="document">
+        <button class="icon-button modal__close" type="button" aria-label="Fechar perfil" data-close-modal>&times;</button>
+        <div class="modal__content" id="teacherModalContent"></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="site-footer__grid">
+        <h2 class="display">Artes Visuais UFMA</h2>
+        <p>Formação estética e pedagógica para transformar o olhar e a sociedade.</p>
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+          <a href="index.html">Perfil</a>
+          <a href="historia.html">História</a>
+          <a href="curriculo.html">Currículo</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="area-do-aluno.html">Área do aluno</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Licenciatura em Artes Visuais</span>
+        <span>Universidade Federal do Maranhão</span>
+      </div>
+    </footer>
+
+    <div class="cursor" aria-hidden="true"></div>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/animations.js"></script>
+    <script defer src="js/main.js"></script>
+  </body>
+</html>

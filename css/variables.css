@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --ink: #151313;
+  --ink-soft: #37302d;
+  --paper: #f5f1ea;
+  --paper-clean: #fffdf8;
+  --paper-deep: #e8dfd1;
+  --line: rgba(21, 19, 19, 0.16);
+  --line-strong: rgba(21, 19, 19, 0.34);
+  --muted: #766d66;
+  --accent: #a43f2d;
+  --accent-dark: #742417;
+  --indigo: #202e4a;
+  --sage: #6c745f;
+
+  --container: min(100% - 32px, 1360px);
+  --container-narrow: min(100% - 32px, 1040px);
+  --header-h: 76px;
+
+  --space-2xs: clamp(0.35rem, 0.33rem + 0.1vw, 0.45rem);
+  --space-xs: clamp(0.55rem, 0.5rem + 0.25vw, 0.8rem);
+  --space-sm: clamp(0.8rem, 0.72rem + 0.4vw, 1.15rem);
+  --space-md: clamp(1.15rem, 1rem + 0.75vw, 1.8rem);
+  --space-lg: clamp(1.8rem, 1.45rem + 1.75vw, 3.4rem);
+  --space-xl: clamp(3rem, 2.2rem + 4vw, 6.8rem);
+  --space-2xl: clamp(4.5rem, 3rem + 7.5vw, 11rem);
+
+  --step--1: clamp(0.8rem, 0.77rem + 0.15vw, 0.92rem);
+  --step-0: clamp(0.95rem, 0.9rem + 0.24vw, 1.1rem);
+  --step-1: clamp(1.08rem, 0.98rem + 0.5vw, 1.42rem);
+  --step-2: clamp(1.3rem, 1.1rem + 1vw, 1.95rem);
+  --step-3: clamp(1.75rem, 1.32rem + 2.15vw, 3.1rem);
+  --step-4: clamp(2.45rem, 1.65rem + 4vw, 5.2rem);
+  --step-5: clamp(3.35rem, 2rem + 6.75vw, 8.6rem);
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-full: 999px;
+  --shadow: 0 24px 80px rgba(32, 22, 17, 0.14);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

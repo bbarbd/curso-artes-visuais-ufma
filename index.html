@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="assets/ufma-logo.png">
+    <title>Licenciatura em Artes Visuais UFMA</title>
+    <meta name="description" content="Site institucional do curso de Licenciatura em Artes Visuais da UFMA. Formação estética e pedagógica para transformar o olhar e a sociedade.">
+    <meta property="og:title" content="Licenciatura em Artes Visuais UFMA">
+    <meta property="og:description" content="Formação estética e pedagógica para transformar o olhar e a sociedade.">
+    <meta property="og:type" content="website">
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..900,0..100,0..1&family=Inter:wght@400;550;650;750;850;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__mark">
+        <strong>AV</strong>
+        <div class="preloader__bar"></div>
+      </div>
+    </div>
+
+    <header class="site-header" data-header>
+      <div class="site-header__inner">
+        <a class="brand" href="index.html" aria-label="Artes Visuais UFMA">
+          <span class="brand__top">ARTES VISUAIS</span>
+          <span class="brand__bottom">UFMA</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Abrir navegação" aria-controls="site-nav" aria-expanded="false">
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="nav-panel" id="site-nav" aria-label="Navegação principal">
+          <a class="nav-link" href="index.html">Perfil</a>
+          <a class="nav-link" href="historia.html">História</a>
+          <a class="nav-link" href="curriculo.html">Currículo</a>
+          <a class="nav-link" href="professores.html">Professores</a>
+          <a class="nav-link" href="projetos.html">Projetos</a>
+          <a class="nav-link" href="area-do-aluno.html">Área do aluno</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="home-title">
+        <div class="hero__grid">
+          <div class="hero__copy" data-reveal>
+            <p class="eyebrow">Licenciatura</p>
+            <h1 class="display" id="home-title" data-split>Artes Visuais UFMA</h1>
+            <p class="lead">Formação estética e pedagógica para transformar o olhar e a sociedade.</p>
+            <div class="hero__actions">
+              <a class="button" href="curriculo.html">Ver matriz curricular</a>
+              <a class="button button--ghost" href="professores.html">Conhecer docentes</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true" data-reveal>
+            <figure class="hero-visual__plate hero-visual__plate--one image-fallback" data-mark="AV">
+              <img class="js-fallback-img" data-home-image="project" alt="" loading="eager">
+            </figure>
+            <figure class="hero-visual__plate hero-visual__plate--two image-fallback" data-mark="UFMA">
+              <img class="js-fallback-img" data-home-image="teacher" alt="" loading="eager">
+            </figure>
+            <div class="hero-visual__label">
+              <strong>3.336h</strong>
+              <span>Carga horária total</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight hairline" aria-label="Dados do curso">
+        <div class="container">
+          <div class="stats-grid" id="homeStats"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="perfil-title">
+        <div class="container profile-layout">
+          <aside class="profile-aside" data-reveal>
+            <h3>Perfil do egresso</h3>
+            <p id="graduateProfile"></p>
+          </aside>
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Perfil do curso</p>
+            <h2 class="display" id="perfil-title">Sensibilidade artística, técnica e propósito educacional.</h2>
+            <div class="text-columns" id="courseDescription"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section hairline" aria-labelledby="historia-preview-title">
+        <div class="container">
+          <div class="section-kicker" data-reveal>
+            <div>
+              <p class="eyebrow">História</p>
+              <h2 class="display" id="historia-preview-title">Tradição em movimento.</h2>
+            </div>
+            <p class="lead">Uma trajetória de tradição, resistência e inovação na educação visual maranhense.</p>
+          </div>
+          <div class="feature-grid" id="historyPreview"></div>
+        </div>
+      </section>
+
+      <section class="section hairline" aria-labelledby="projetos-preview-title">
+        <div class="container">
+          <div class="section-kicker" data-reveal>
+            <div>
+              <p class="eyebrow">Projetos</p>
+              <h2 class="display" id="projetos-preview-title">Pesquisa, ensino e extensão.</h2>
+            </div>
+            <p class="lead">Projetos do curso atravessam acervo, imagem impressa, fotografia, culturas populares, educação ambiental e iniciação à docência.</p>
+          </div>
+          <div class="projects-grid" id="featuredProjects"></div>
+        </div>
+      </section>
+
+      <section class="section hairline" aria-labelledby="docentes-preview-title">
+        <div class="container">
+          <div class="section-kicker" data-reveal>
+            <div>
+              <p class="eyebrow">Professores</p>
+              <h2 class="display" id="docentes-preview-title">Corpo docente.</h2>
+            </div>
+            <p class="lead">Docentes com atuação em arte, educação, cultura popular, fotografia, história da arte, conservação, tecnologia e mediação cultural.</p>
+          </div>
+          <div class="preview-band" id="teacherPreview"></div>
+          <div class="preview-band__action" data-reveal>
+            <a class="button" href="professores.html">Conhecer todos os docentes</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section hairline" aria-labelledby="depoimentos-title">
+        <div class="container">
+          <div class="section-kicker" data-reveal>
+            <div>
+              <p class="eyebrow">Depoimentos</p>
+              <h2 class="display" id="depoimentos-title">Olhares formados aqui.</h2>
+            </div>
+          </div>
+          <div class="scroller" id="homeTestimonials"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__grid">
+        <h2 class="display">Artes Visuais UFMA</h2>
+        <p>Formação estética e pedagógica para transformar o olhar e a sociedade.</p>
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+          <a href="historia.html">História</a>
+          <a href="curriculo.html">Currículo</a>
+          <a href="professores.html">Professores</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="area-do-aluno.html">Área do aluno</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Licenciatura em Artes Visuais</span>
+        <span>Universidade Federal do Maranhão</span>
+      </div>
+    </footer>
+
+    <div class="cursor" aria-hidden="true"></div>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+    <script defer src="js/data.js"></script>
+    <script defer src="js/animations.js"></script>
+    <script defer src="js/main.js"></script>
+  </body>
+</html>
